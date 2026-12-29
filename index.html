@@ -4,204 +4,378 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#041822">
-  <title>قِصّة للعطور | مجموعة فالي</title>
-  <meta name="description" content="اكتشف إمبريال فالي وهدسون فالي ولا لونا. تنقّل بين مشاهد العطور واستكشف مكوّناتها واختر عطرك المفضّل.">
+  <title>قِصّة للعطور | متجر مجموعة فالي — مصر</title>
+  <meta name="description" content="متجر قِصّة للعطور في مصر. اكتشف مجموعة فالي وعطور العود والمسك ومعطّرات الجسم والشعر بأسعار الجنيه المصري وخيارات دفع محلية متعددة.">
+  <meta property="og:title" content="قِصّة للعطور | متجر مجموعة فالي — مصر">
+  <meta property="og:description" content="تسوّق مجموعة عطور فالي والعود والمسك بأسعار الجنيه المصري مع شحن لجميع المحافظات وخيارات دفع متنوعة.">
   <meta property="og:image" content="assets/imperial-scene.webp">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" href="assets/amiri.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/plex.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/bodoni.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/imperial.webp" as="image" fetchpriority="high">
   <link rel="preload" href="assets/fjord.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="style.css?v=2">
-  <link rel="stylesheet" href="sections.css?v=2">
-  <link rel="stylesheet" href="mobile.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="sections.css?v=3">
+  <link rel="stylesheet" href="mobile.css?v=3">
   <script defer src="sound.js"></script>
   <script defer src="assets/gsap.js"></script>
   <script defer src="mist.js"></script>
-  <script defer src="app.js?v=2"></script>
+  <script defer src="store.js?v=3"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body data-perfume="0">
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
-  <defs>
-    <clipPath id="clip-imperial" clipPathUnits="objectBoundingBox">
-      <path transform="scale(0.00083333333)" d="
-        M597 103
-        C521 103 478 140 478 202
-        C478 237 490 260 506 269
-        L508 272 L504 276
-        C514 291 514 315 505 334
-        L505 337
-        C466 371 448.5 391 448.5 461
-        L448.5 1064
-        C448.5 1084 518 1095.5 597 1095.5
-        C676 1095.5 744 1084 744 1064
-        L744 461
-        C744 391 728 371 689 337
-        L689 334
-        C680 315 680 291 690 276
-        L686 272 L688 269
-        C704 260 716 237 716 202
-        C716 140 673 103 597 103 Z"/>
-    </clipPath>
-    <clipPath id="clip-hudson" clipPathUnits="objectBoundingBox">
-      <path transform="scale(0.00083333333)" d="
-        M600 104
-        C524 104 483 142 483 203
-        C483 231 493 256 508 271
-        C519 293 519 310 509 333
-        L509 337
-        C469 372 453 394 453 454
-        L452 1057
-        C452 1087 520 1096 600 1096
-        C680 1096 743 1087 743 1057
-        L746 454
-        C746 394 731 372 692 337
-        L692 333
-        C684 310 684 293 693 271
-        C708 256 717 231 717 203
-        C717 142 676 104 600 104 Z"/>
-    </clipPath>
-    <clipPath id="clip-luna" clipPathUnits="objectBoundingBox">
-      <path transform="scale(0.00083333333)" d="
-        M611 99
-        C533 99 491 138 491 200
-        C491 234 504 258 519 267
-        L519 271
-        C528 291 528 313 518 331
-        L518 334
-        C475 370 461 395 461 464
-        L461 1070
-        C461 1094 521 1104 610 1104
-        C699 1104 758 1094 758 1070
-        L760 464
-        C760 395 747 370 706 334
-        L706 331
-        C696 313 696 291 705 271
-        L705 267
-        C720 258 731 234 731 200
-        C731 138 689 99 611 99 Z"/>
-    </clipPath>
-  </defs>
-</svg>
+    <defs>
+      <clipPath id="clip-imperial" clipPathUnits="objectBoundingBox">
+        <path transform="scale(0.00083333333)" d="
+          M597 103
+          C521 103 478 140 478 202
+          C478 237 490 260 506 269
+          L508 272 L504 276
+          C514 291 514 315 505 334
+          L505 337
+          C466 371 448.5 391 448.5 461
+          L448.5 1064
+          C448.5 1084 518 1095.5 597 1095.5
+          C676 1095.5 744 1084 744 1064
+          L744 461
+          C744 391 728 371 689 337
+          L689 334
+          C680 315 680 291 690 276
+          L686 272 L688 269
+          C704 260 716 237 716 202
+          C716 140 673 103 597 103 Z"/>
+      </clipPath>
+      <clipPath id="clip-hudson" clipPathUnits="objectBoundingBox">
+        <path transform="scale(0.00083333333)" d="
+          M600 104
+          C524 104 483 142 483 203
+          C483 231 493 256 508 271
+          C519 293 519 310 509 333
+          L509 337
+          C469 372 453 394 453 454
+          L452 1057
+          C452 1087 520 1096 600 1096
+          C680 1096 743 1087 743 1057
+          L746 454
+          C746 394 731 372 692 337
+          L692 333
+          C684 310 684 293 693 271
+          C708 256 717 231 717 203
+          C717 142 676 104 600 104 Z"/>
+      </clipPath>
+      <clipPath id="clip-luna" clipPathUnits="objectBoundingBox">
+        <path transform="scale(0.00083333333)" d="
+          M611 99
+          C533 99 491 138 491 200
+          C491 234 504 258 519 267
+          L519 271
+          C528 291 528 313 518 331
+          L518 334
+          C475 370 461 395 461 464
+          L461 1070
+          C461 1094 521 1104 610 1104
+          C699 1104 758 1094 758 1070
+          L760 464
+          C760 395 747 370 706 334
+          L706 331
+          C696 313 696 291 705 271
+          L705 267
+          C720 258 731 234 731 200
+          C731 138 689 99 611 99 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
   <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.6C10 18.7 2 13.3 2 8.4 2 3.2 8.3 1.1 12 6.1 15.7 1.1 22 3.2 22 8.4c0 4.9-8 10.3-10 12.2Z"/></symbol>
     <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.7"/><path d="m16.3 16.3 5.2 5.2"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M6 8h12l1 12.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20.5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
     <symbol id="close" viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></symbol>
     <symbol id="bars" viewBox="0 0 24 24"><path d="M1 8h22M7 16h16"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h12v10H2z"/><path d="M14 9h4l3 3.5V16h-7z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6.5v5.3c0 4.6 3.3 8.6 8 9.7 4.7-1.1 8-5.1 8-9.7V6.5L12 3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6.5 15h4"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5.5A2.5 2.5 0 0 1 3 16.5v-9Z"/><path d="M16 12h4v3h-4a1.5 1.5 0 0 1 0-3Z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></symbol>
+    <symbol id="arrow-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13"/></symbol>
     <symbol id="flower" viewBox="0 0 80 80">
       <path d="M40 4Q57 4 58 22Q76 23 76 40T58 58Q57 76 40 76T22 58Q4 57 4 40T22 22Q23 4 40 4Z"/>
       <path d="M40 10Q53 10 53 27Q70 27 70 40T53 53Q53 70 40 70T27 53Q10 53 10 40T27 27Q27 10 40 10Z"/>
       <path d="M40 21Q41 39 59 40Q41 41 40 59Q39 41 21 40Q39 39 40 21Z"/>
     </symbol>
   </svg>
-  <a class="skip" href="#notes" data-t="discover">اكتشف العطر</a>
+
+  <a class="skip" href="#shop">انتقل إلى المتجر</a>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="logo" aria-label="قِصّة للعطور">
+      <img src="assets/logo.svg" alt="قِصّة" width="120" height="64">
+    </a>
+
+    <nav class="nav" aria-label="التنقّل الرئيسي">
+      <a href="#home">الرئيسية</a>
+      <a href="#shop">المتجر</a>
+      <a href="#finder">اختر عطرك</a>
+      <button type="button" data-open="story">قصّتنا</button>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" data-open="search" aria-label="البحث عن عطر">
+        <svg><use href="#search"/></svg>
+      </button>
+      <button type="button" class="icon-btn" data-open="saved" aria-label="المفضّلة">
+        <svg><use href="#heart"/></svg>
+        <span class="badge-num" id="count" hidden>0</span>
+      </button>
+      <button type="button" class="icon-btn cart-trigger" data-open-cart aria-label="سلة التسوّق">
+        <svg><use href="#bag"/></svg>
+        <span class="badge-num" id="cartCount" hidden>0</span>
+      </button>
+      <button type="button" class="mobile-menu icon-btn" data-open="menu" aria-label="القائمة">
+        <svg><use href="#bars"/></svg>
+      </button>
+    </div>
+  </header>
+
   <main>
-    <section class="journey" id="home" data-label="valley">
+    <section class="journey" id="home" aria-label="عرض العطور التفاعلي بالتمرير">
       <div class="screen">
         <div class="editorial" id="notes" aria-labelledby="layers" inert>
-          <div class="macro" aria-hidden="true"><img src="assets/blue-scene.webp" alt="" id="material" loading="lazy"></div>
-          <div class="giant" aria-hidden="true" dir="ltr"></div>
+          <div class="macro" aria-hidden="true">
+            <img src="assets/blue-scene.webp" alt="" id="material" loading="lazy">
+          </div>
+          <div class="giant" aria-hidden="true">برغموت</div>
           <div class="orbit">
             <div class="guide"></div>
             <div id="spots"></div>
           </div>
           <div class="note-copy">
-            <div id="currentName"></div>
-            <h2 id="layers" data-t="layers">طبقات العطر</h2>
+            <div id="currentName">إمبريال فالي</div>
+            <h2 id="layers">طبقات العطر</h2>
             <div id="layersList"></div>
+            <div class="editorial-switch" role="group" aria-label="تبديل العطر"></div>
             <div class="buy">
-              <a id="shop" class="cta" rel="noopener" target="_blank" data-t="shop">تسوّق من قِصّة</a>
-              <span data-t="price">٢٣ د.ك · ٢٠٠ مل</span>
+              <button type="button" class="cta" id="editorialAdd">أضف إلى السلة</button>
+              <span class="editorial-price tabular" id="editorialPrice">٥٬٢٠٠ ج.م · ٢٠٠ مل</span>
             </div>
           </div>
         </div>
-        <div class="hero" aria-roledescription="carousel" data-label="switch">
+
+        <div class="hero" aria-roledescription="carousel" aria-label="تنقّل بين مشاهد العطور بالتمرير">
           <div class="world" aria-hidden="true">
             <div class="scenery">
-              <img class="landscape current" src="assets/fjord.webp" alt="" fetchpriority="high" draggable="false">
-              <img class="landscape" src="assets/dunes.webp" alt="" draggable="false">
-              <img class="landscape" src="assets/ruby.webp" alt="" draggable="false">
+              <img class="landscape current" src="assets/fjord.webp" alt="مشهد إمبريال فالي الجليدي" fetchpriority="high" draggable="false">
+              <img class="landscape" src="assets/dunes.webp" alt="مشهد هدسون فالي الصحراوي" draggable="false">
+              <img class="landscape" src="assets/ruby.webp" alt="مشهد لا لونا الياقوتي" draggable="false">
             </div>
             <div class="sunshaft"></div>
             <div class="waves"><i></i><i></i><i></i></div>
             <div class="shadow"></div>
           </div>
-          <div class="letters" aria-hidden="true" dir="ltr">
-            <div class="word left"></div><div class="word right"></div>
+
+          <div class="letters" aria-hidden="true">
+            <div class="word right"></div>
+            <div class="word left"></div>
           </div>
-          <header>
-            <a href="#home" class="logo"><img src="assets/logo.svg" alt="قِصّة GISSAH" width="140" height="75"></a>
-            <nav class="nav" data-label="nav">
-              <a href="#notes" data-t="layers">طبقات العطر</a>
-              <a href="#collection" data-t="collection">مجموعة فالي</a>
-              <a href="#finder" data-t="match">اختر عطرك</a>
-              <button data-open="story" data-t="story">قصّتنا</button>
-            </nav>
-            <button class="mobile-menu icon-btn" data-open="menu" data-label="menu"><svg><use href="#bars"/></svg></button>
-            <div class="utilities">
-              <button class="icon-btn" data-open="saved" data-label="saved"><svg><use href="#heart"/></svg><span id="count" hidden></span></button>
-              <button class="icon-btn search-btn" data-open="search" data-label="search"><svg><use href="#search"/></svg></button>
-              <button class="language" data-lang lang="en">EN</button>
-              <button id="sound" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="soundText">تشغيل الصوت</span></button>
-            </div>
-          </header>
+
           <div class="hero-copy">
             <div class="changing" aria-live="polite" aria-atomic="true">
+              <div class="hero-kicker" id="heroKicker">عطور فالي · أو دو بارفان ٢٠٠ مل</div>
               <h1>إمبريال فالي</h1>
               <p id="tagline">انتعاش البرغموت يلتقي بدفء العود والجلد.</p>
+              <div class="hero-price tabular" id="heroPrice">٥٬٢٠٠ ج.م</div>
             </div>
             <div class="actions">
-              <a class="cta" href="#notes" data-t="discover">اكتشف العطر</a>
-              <button class="round favorite" data-save="0" data-label="save" aria-pressed="false"><svg><use href="#heart"/></svg></button>
+              <button type="button" class="cta" id="heroBuy">أضف إلى السلة</button>
+              <a class="cta-ghost" href="#shop">تصفّح المتجر</a>
+              <button type="button" class="round favorite" data-save="0" aria-label="أضف للمفضّلة" aria-pressed="false">
+                <svg><use href="#heart"/></svg>
+              </button>
             </div>
           </div>
+
           <div class="picker">
-            <div class="selectors" role="group" data-label="switch"></div>
-            <div class="page-line" dir="ltr"><span id="counter">01</span><i></i><span>03</span></div>
+            <div class="selectors" role="group" aria-label="اختر مشهد العطر"></div>
+            <div class="chapter-strip" aria-label="مراحل التمرير">
+              <button type="button" class="chapter-btn active" data-chapter="0">٠١ إمبريال</button>
+              <button type="button" class="chapter-btn" data-chapter="1">٠٢ هدسون</button>
+              <button type="button" class="chapter-btn" data-chapter="2">٠٣ لا لونا</button>
+              <button type="button" class="chapter-btn" data-chapter="3">٠٤ المكوّنات</button>
+            </div>
+            <div class="page-line">
+              <span id="counter" class="tabular">٠١</span>
+              <i></i>
+              <span class="tabular">٠٣</span>
+            </div>
           </div>
-          <a href="#notes" class="scroll"><span data-t="roll">مرّر للاكتشاف</span><i></i></a>
+
+          <button type="button" id="sound" class="sound-pill" aria-pressed="false" aria-label="تشغيل الصوت">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            <span id="soundText">تشغيل الصوت</span>
+          </button>
+
+          <button type="button" class="scroll" id="scrollNext" aria-label="مرّر لتقليب الصور">
+            <span id="scrollLabel">مرّر لتقليب العطور</span>
+            <i></i>
+          </button>
         </div>
+
         <div class="carrier">
           <div class="tilt">
             <div class="drift">
               <div class="actor"></div>
-              <button id="spray" data-label="spray" aria-pressed="false"><span class="press"><i></i><span data-t="spray"></span></span></button>
+              <button type="button" id="spray" aria-label="جرّب رشّة العطر" aria-pressed="false">
+                <span class="press"><i></i><span>جرّب الرشّة</span></span>
+              </button>
             </div>
           </div>
         </div>
+
         <div class="progress" aria-hidden="true"></div>
       </div>
     </section>
 
+    <section class="shop-section" id="shop" aria-labelledby="shopTitle">
+      <div class="container">
+        <div class="shop-head">
+          <div class="shop-heading-group">
+            <h2 id="shopTitle">متجر قِصّة للعطور</h2>
+            <p class="shop-lead">اختر عطرك المفضّل بالأسعار المصرية مع أحجام متنوعة وشحن لجميع المحافظات.</p>
+          </div>
+          <div class="shop-controls">
+            <div class="filter-bar" role="tablist" aria-label="تصفية المنتجات" id="categoryFilters"></div>
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">ترتيب المنتجات</label>
+              <select id="sortSelect" aria-label="ترتيب المنتجات">
+                <option value="featured">الترتيب: الأكثر تميزاً</option>
+                <option value="price-asc">السعر: من الأقل للأعلى</option>
+                <option value="price-desc">السعر: من الأعلى للأقل</option>
+                <option value="name">الاسم: أ - ي</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="trust-strip" aria-label="مزايا التسوّق من قِصّة مصر">
+          <div class="trust-item">
+            <svg><use href="#truck"/></svg>
+            <div>
+              <strong>شحن سريع لكل مصر</strong>
+              <span>مجاني للطلبات فوق ٥٬٠٠٠ ج.م</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <svg><use href="#card"/></svg>
+            <div>
+              <strong>دفع محلي متنوّع</strong>
+              <span>ميزة · فودافون كاش · إنستا باي · فوري</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <svg><use href="#wallet"/></svg>
+            <div>
+              <strong>تقسيط بدون فوائد</strong>
+              <span>متاح عبر فاليو وسهولة وسمبل</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <svg><use href="#shield"/></svg>
+            <div>
+              <strong>عطور أصلية مضمونة</strong>
+              <span>الدفع عند الاستلام متاح بكل المحافظات</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="collection" id="collection" aria-labelledby="range">
-      <div class="ticker" aria-hidden="true" dir="ltr"></div>
-      <h2 id="range" class="sr-only" data-t="collection">مجموعة فالي</h2>
+      <div class="ticker" aria-hidden="true"></div>
+      <h2 id="range" class="sr-only">مجموعة فالي الرئيسية</h2>
       <div class="products"></div>
     </section>
+
     <section id="finder" aria-labelledby="quizTitle">
       <div class="rosette" aria-hidden="true"></div>
       <div class="test">
-        <div class="quiz-top"><span data-t="question">أيّ عطر يشبهك؟</span><div id="marks"></div></div>
+        <div class="quiz-top">
+          <span>أيّ عطر يشبه شخصيتك؟</span>
+          <div id="marks"></div>
+        </div>
         <div id="quiz" aria-live="polite"></div>
       </div>
     </section>
+
     <div class="curtain" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
   </main>
-  <footer>
-    <a href="#home" class="logo"><img src="assets/logo.svg" alt="قِصّة GISSAH" width="140" height="75" loading="lazy"></a>
-    <div class="foot-links">
-      <button data-open="story" data-t="story">قصّتنا</button>
-      <a href="https://kw.gissah.com/ar/our-locations" target="_blank" rel="noopener" data-t="locations">الفروع</a>
-      <a href="https://kw.gissah.com/ar" target="_blank" rel="noopener" data-t="store">المتجر الرسمي</a>
-      <button data-lang>EN</button>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a href="#home" class="logo" aria-label="قِصّة"><img src="assets/logo.svg" alt="قِصّة" width="90" height="48" loading="lazy"></a>
+      <div class="foot-links">
+        <a href="#shop">المتجر</a>
+        <a href="#finder">اختر عطرك</a>
+        <button type="button" data-open="orders">طلباتي</button>
+        <button type="button" data-open="story">قصّتنا</button>
+        <button type="button" data-open="saved">المفضّلة</button>
+      </div>
     </div>
-    <small data-t="disclaimer">تصوّر تصميمي مستقل لدار قِصّة الكويتية</small>
+    <div class="footer-bottom">
+      <div class="payment-line" aria-label="وسائل الدفع المقبولة بالجنيه المصري">
+        وسائل الدفع المتاحة: فيزا · ماستركارد · ميزة · فودافون كاش · إنستا باي · فوري · فاليو · الدفع عند الاستلام
+      </div>
+      <small>© ٢٠٢٦ قِصّة للعطور — متجر إلكتروني بالأسعار المصرية (ج.م)</small>
+    </div>
   </footer>
-  <dialog aria-labelledby="panelTitle">
-    <button class="dismiss icon-btn" data-close data-label="close"><svg><use href="#close"/></svg></button>
+
+  <!-- General dialog: search, saved, story, menu, orders -->
+  <dialog id="infoDialog" aria-labelledby="panelTitle">
+    <button type="button" class="dismiss icon-btn" data-close aria-label="إغلاق">
+      <svg><use href="#close"/></svg>
+    </button>
     <div id="panel"></div>
   </dialog>
-  <div class="toast" role="status"></div>
+
+  <!-- Product Detail Modal (PDP) -->
+  <dialog id="pdpDialog" class="pdp-dialog" aria-labelledby="pdpTitle">
+    <button type="button" class="dismiss icon-btn" data-close-pdp aria-label="إغلاق تفاصيل المنتج">
+      <svg><use href="#close"/></svg>
+    </button>
+    <div id="pdpContent"></div>
+  </dialog>
+
+  <!-- Cart Slide-over Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="cart-head">
+      <h2 id="cartTitle">سلة التسوّق</h2>
+      <button type="button" class="icon-btn" id="closeCart" aria-label="إغلاق السلة">
+        <svg><use href="#close"/></svg>
+      </button>
+    </div>
+    <div id="cartShippingBar" class="shipping-bar"></div>
+    <div class="cart-body" id="cartItems"></div>
+    <div class="cart-foot" id="cartFooter"></div>
+  </aside>
+
+  <!-- Egyptian Checkout Dialog -->
+  <dialog id="checkoutDialog" class="checkout-dialog" aria-labelledby="checkoutTitle">
+    <button type="button" class="dismiss icon-btn" data-close-checkout aria-label="إغلاق إتمام الطلب">
+      <svg><use href="#close"/></svg>
+    </button>
+    <div id="checkoutContent"></div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
